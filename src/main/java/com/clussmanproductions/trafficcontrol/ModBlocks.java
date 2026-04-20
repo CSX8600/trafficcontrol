@@ -89,6 +89,9 @@ public class ModBlocks {
 	public static BlockWCHBell wch_bell;
 	@ObjectHolder("wch_mechanical_bell")
 	public static BlockWCHMechanicalBell wch_mechanical_bell;
+	@ObjectHolder("teardrop_bell")
+	public static BlockTeardropBell teardrop_bell;
+	
 	@ObjectHolder("traffic_sensor_left")
 	public static BlockTrafficSensorLeft traffic_sensor_left;
 	@ObjectHolder("traffic_sensor_straight")
@@ -114,6 +117,13 @@ public class ModBlocks {
 	public static BlockPedestrianButton pedestrian_button;
 	@ObjectHolder("traffic_sensor_right")
 	public static BlockTrafficSensorRight traffic_sensor_right;
+
+	@ObjectHolder("gate_guard")
+	public static BlockGateGuard gate_guard;
+	@ObjectHolder("safetran_type_1")
+	public static BlockSafetranType1 safetran_type_1;
+	@ObjectHolder("wayside_horn")
+	public static BlockWaysideHorn wayside_horn;
 	
 
 	@SideOnly(Side.CLIENT)
@@ -161,6 +171,9 @@ public class ModBlocks {
 		traffic_sensor_right.initModel();
 		traffic_light_6.initModel();
 		vertical_wig_wag.initModel();
-		
+		gate_guard.initModel();
+		teardrop_bell.initModel();
+		safetran_type_1.initModel();
+		wayside_horn.initModel();
 	}
 }

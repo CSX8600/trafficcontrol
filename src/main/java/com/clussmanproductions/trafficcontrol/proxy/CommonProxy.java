@@ -8,57 +8,7 @@ import com.clussmanproductions.trafficcontrol.Config;
 import com.clussmanproductions.trafficcontrol.ModBlocks;
 import com.clussmanproductions.trafficcontrol.ModSounds;
 import com.clussmanproductions.trafficcontrol.ModTrafficControl;
-import com.clussmanproductions.trafficcontrol.blocks.BlockChannelizer;
-import com.clussmanproductions.trafficcontrol.blocks.BlockConcreteBarrier;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCone;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingGateBase;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingGateCrossbuck;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingGateGate;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingGateLamps;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingGatePole;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelayNE;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelayNW;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelaySE;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelaySW;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelayTopNE;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelayTopNW;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelayTopSE;
-import com.clussmanproductions.trafficcontrol.blocks.BlockCrossingRelayTopSW;
-import com.clussmanproductions.trafficcontrol.blocks.BlockDrum;
-import com.clussmanproductions.trafficcontrol.blocks.BlockHorizontalPole;
-import com.clussmanproductions.trafficcontrol.blocks.BlockLightSource;
-import com.clussmanproductions.trafficcontrol.blocks.BlockOverhead;
-import com.clussmanproductions.trafficcontrol.blocks.BlockOverheadCrossbuck;
-import com.clussmanproductions.trafficcontrol.blocks.BlockOverheadLamps;
-import com.clussmanproductions.trafficcontrol.blocks.BlockOverheadPole;
-import com.clussmanproductions.trafficcontrol.blocks.BlockPedestrianButton;
-import com.clussmanproductions.trafficcontrol.blocks.BlockSafetranMechanical;
-import com.clussmanproductions.trafficcontrol.blocks.BlockSafetranType3;
-import com.clussmanproductions.trafficcontrol.blocks.BlockShuntBorder;
-import com.clussmanproductions.trafficcontrol.blocks.BlockShuntIsland;
-import com.clussmanproductions.trafficcontrol.blocks.BlockSign;
-import com.clussmanproductions.trafficcontrol.blocks.BlockStreetLightDouble;
-import com.clussmanproductions.trafficcontrol.blocks.BlockStreetLightSingle;
-import com.clussmanproductions.trafficcontrol.blocks.BlockStreetSign;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLight;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLight1;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLight2;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLight4;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLight5;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLight5Upper;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLight6;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLightControlBox;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficLightDoghouse;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficRail;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficSensorLeft;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficSensorRight;
-import com.clussmanproductions.trafficcontrol.blocks.BlockTrafficSensorStraight;
-import com.clussmanproductions.trafficcontrol.blocks.BlockType3Barrier;
-import com.clussmanproductions.trafficcontrol.blocks.BlockType3BarrierRight;
-import com.clussmanproductions.trafficcontrol.blocks.BlockVerticalWigWag;
-import com.clussmanproductions.trafficcontrol.blocks.BlockWCHBell;
-import com.clussmanproductions.trafficcontrol.blocks.BlockWCHMechanicalBell;
-import com.clussmanproductions.trafficcontrol.blocks.BlockWigWag;
+import com.clussmanproductions.trafficcontrol.blocks.*;
 import com.clussmanproductions.trafficcontrol.gui.GuiProxy;
 import com.clussmanproductions.trafficcontrol.item.ItemCone;
 import com.clussmanproductions.trafficcontrol.item.ItemCrossingRelayBox;
@@ -82,6 +32,7 @@ import com.clussmanproductions.trafficcontrol.tileentity.CrossingLampsTileEntity
 import com.clussmanproductions.trafficcontrol.tileentity.PedestrianButtonTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.RelayTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.SafetranMechanicalTileEntity;
+import com.clussmanproductions.trafficcontrol.tileentity.SafetranType1TileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.SafetranType3TileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.ShuntBorderTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.ShuntIslandTileEntity;
@@ -89,6 +40,7 @@ import com.clussmanproductions.trafficcontrol.tileentity.SignTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.StreetLightDoubleTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.StreetLightSingleTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.StreetSignTileEntity;
+import com.clussmanproductions.trafficcontrol.tileentity.TeardropBellTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.TrafficLight1TileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.TrafficLight2TileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.TrafficLight4TileEntity;
@@ -101,6 +53,7 @@ import com.clussmanproductions.trafficcontrol.tileentity.Type3BarrierTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.VerticalWigWagTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.WCHBellTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.WCHMechanicalBellTileEntity;
+import com.clussmanproductions.trafficcontrol.tileentity.WaysideHornTileEntity;
 import com.clussmanproductions.trafficcontrol.tileentity.WigWagTileEntity;
 import com.clussmanproductions.trafficcontrol.util.OpenComputersHelper;
 
@@ -123,7 +76,6 @@ import net.minecraftforge.fml.common.network.NetworkRegistry;
 import net.minecraftforge.fml.common.registry.GameRegistry;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
-import com.clussmanproductions.trafficcontrol.blocks.BlockStand;
 
 @EventBusSubscriber
 public class CommonProxy {
@@ -183,6 +135,10 @@ public class CommonProxy {
 		e.getRegistry().register(new BlockTrafficSensorRight());
 		e.getRegistry().register(new BlockVerticalWigWag());
 		e.getRegistry().register(new BlockWCHMechanicalBell());
+		e.getRegistry().register(new BlockGateGuard());
+		e.getRegistry().register(new BlockTeardropBell());
+		e.getRegistry().register(new BlockSafetranType1());
+		e.getRegistry().register(new BlockWaysideHorn());
 
 		GameRegistry.registerTileEntity(CrossingGateGateTileEntity.class, ModTrafficControl.MODID + "_crossinggategate");
 		GameRegistry.registerTileEntity(SafetranType3TileEntity.class, ModTrafficControl.MODID + "_safetrantyp3");
@@ -210,6 +166,9 @@ public class CommonProxy {
 		GameRegistry.registerTileEntity(TrafficLight6TileEntity.class, ModTrafficControl.MODID + "_trafficlight6");
 		GameRegistry.registerTileEntity(PedestrianButtonTileEntity.class, ModTrafficControl.MODID + "_pedestrianbutton");
 		GameRegistry.registerTileEntity(VerticalWigWagTileEntity.class, ModTrafficControl.MODID + "_verticalwigwag");
+		GameRegistry.registerTileEntity(TeardropBellTileEntity.class, ModTrafficControl.MODID + "_teardropbell");
+		GameRegistry.registerTileEntity(SafetranType1TileEntity.class, ModTrafficControl.MODID + "_safetrantype1");
+		GameRegistry.registerTileEntity(WaysideHornTileEntity.class, ModTrafficControl.MODID + "_waysidehorn");
 	}
 
 	@SubscribeEvent
@@ -282,6 +241,10 @@ public class CommonProxy {
 		e.getRegistry().register(new ItemStreetSign(ModBlocks.street_sign).setRegistryName(ModBlocks.street_sign.getRegistryName()));
 		e.getRegistry().register(new ItemBlock(ModBlocks.pedestrian_button).setRegistryName(ModBlocks.pedestrian_button.getRegistryName()));
 		e.getRegistry().register(new ItemBlock(ModBlocks.traffic_sensor_right).setRegistryName(ModBlocks.traffic_sensor_right.getRegistryName()));
+		e.getRegistry().register(new ItemBlock(ModBlocks.gate_guard).setRegistryName(ModBlocks.gate_guard.getRegistryName()));
+		e.getRegistry().register(new ItemBlock(ModBlocks.teardrop_bell).setRegistryName(ModBlocks.teardrop_bell.getRegistryName()));
+		e.getRegistry().register(new ItemBlock(ModBlocks.safetran_type_1).setRegistryName(ModBlocks.safetran_type_1.getRegistryName()));
+		e.getRegistry().register(new ItemBlock(ModBlocks.wayside_horn).setRegistryName(ModBlocks.wayside_horn.getRegistryName()));
 	}
 
 	@SubscribeEvent
@@ -295,6 +258,9 @@ public class CommonProxy {
 		e.getRegistry().register(ModSounds.wigWag);
 		e.getRegistry().register(ModSounds.wch_mechanical_bell);
 		e.getRegistry().register(ModSounds.screwdriver);
+		e.getRegistry().register(ModSounds.teardrop_bell);
+		e.getRegistry().register(ModSounds.safetranType1Event);
+		e.getRegistry().register(ModSounds.waysideHornEvent);
 	}
 
 	public void preInit(FMLPreInitializationEvent e)

@@ -14,6 +14,21 @@
         "category": "block",
         "sounds": [ "trafficcontrol:safetran_type_3" ]
     },
+    "safetran_type_1":
+    {
+        "category": "block",
+        "sounds": [ "trafficcontrol:safetran_type_1" ]
+    },
+    "wayside_horn":
+    {
+        "category": "block",
+        "sounds": [ "trafficcontrol:wayside_horn" ]
+    },
+    "teardrop_bell":
+    {
+        "category": "block",
+        "sounds": [ "trafficcontrol:teardrop_bell" ]
+    },
     "safetran_mechanical":
     {
         "category": "block",

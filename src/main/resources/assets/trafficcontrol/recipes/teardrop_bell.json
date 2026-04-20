@@ -1,0 +1,26 @@
+{
+   "type":"minecraft:crafting_shaped",
+   "pattern":[
+      " N ",
+      "NGN",
+      " I "
+   ],
+   "key":{
+      "G":{
+         "type":"forge:ore_dict",
+         "ore":"ingotGold"
+      },
+      "I":{
+         "type":"forge:ore_dict",
+         "ore":"ingotIron"
+      },
+      "N":{
+        "type":"forge:ore_dict",
+        "ore":"nuggetIron"
+      }
+   },
+   "result":{
+      "item":"trafficcontrol:teardrop_bell",
+      "count":1
+   }
+}

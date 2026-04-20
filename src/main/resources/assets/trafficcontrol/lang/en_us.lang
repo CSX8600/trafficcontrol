@@ -32,6 +32,10 @@ tile.trafficcontrol.traffic_sensor_straight.name=Traffic Sensor (Straight)
 tile.trafficcontrol.pedestrian_button.name=Pedestrian Button
 tile.trafficcontrol.traffic_sensor_right.name=Traffic Sensor (Right)
 tile.trafficcontrol.vertical_wig_wag.name=Upper Quadrant Wig Wag
+tile.trafficcontrol.gate_guard.name=Crossing Gate Wind Guard
+tile.trafficcontrol.teardrop_bell.name=U.S.& S. Co. Teardrop Bell
+tile.trafficcontrol.safetran_type_1.name=SafeTran Type 1 Electronic Bell
+tile.trafficcontrol.wayside_horn.name=Wayside Horn
 
 #items
 item.trafficcontrol.crossing_relay_box.name=Crossing Gate Relay
@@ -88,6 +92,7 @@ itemGroup.Traffic Control=Traffic Control
 
 #Keys
 key.entityclassrenderer.toggle=Toggle Entity Class Display
+key.hotreload.toggle=Hot Reload Sign Packs
 key.trafficcontrol.category=Traffic Control
 
 #Tooltips
@@ -95,5 +100,8 @@ trafficcontrol.tooltip.tuner=Use to link components to Crossing Gate Relays or T
 trafficcontrol.tooltip.crossingrelay=Uses Shunts or Redstone to control crossing components.
 trafficcontrol.tooltip.trafficbox=Uses Redstone or Traffic Sensors to control traffic signal components.
 trafficcontrol.tooltip.cone=Can be worn as a hat.
-trafficcontrol.tooltip.screwdriver=Can be used to rotate Traffic Control blocks. Use while sneaking to rotate in the opposite direction.
+trafficcontrol.tooltip.screwdriver=Can be used to rotate Traffic Control blocks. Use while sneaking to rotate in the opposite direction. Right-click a crossing relay with an empty hand (not the tuner) to open bell timing.
+
+trafficcontrol.gui.relay.title=Crossing relay
+trafficcontrol.gui.relay.bellstop=Bell stop after (seconds). 0 = ring until crossing clears
 trafficcontrol.tooltip.help=[Press SHIFT for more info]

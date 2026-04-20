@@ -39,6 +39,7 @@ import net.minecraftforge.registries.IForgeRegistry;
 public class ClientProxy extends CommonProxy {
 
 	public static KeyBinding entityClassRendererKey;
+	public static KeyBinding hotReloadSignPacksKey;
 	@SubscribeEvent
 	public void preInit(FMLPreInitializationEvent e)
 	{
@@ -68,7 +69,9 @@ public class ClientProxy extends CommonProxy {
 //		ProgressManager.pop(progressBar);
 
 		entityClassRendererKey = new KeyBinding("key.entityclassrenderer.toggle", Keyboard.KEY_RBRACKET, "key.trafficcontrol.category");
+		hotReloadSignPacksKey = new KeyBinding("key.hotreload.toggle", Keyboard.KEY_RBRACKET, "key.trafficcontrol.category");
 		ClientRegistry.registerKeyBinding(entityClassRendererKey);
+		ClientRegistry.registerKeyBinding(hotReloadSignPacksKey);
 	}
 
 	@SubscribeEvent
@@ -95,9 +98,17 @@ public class ClientProxy extends CommonProxy {
 		}
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":crossing_gate_pole_ext", "rotation=down"));
 		
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm_mount", "normal"));
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm", "normal"));
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm", "lamp=off"));
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm", "lamp=on"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm_mount", "normal"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm", "normal"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm", "lamp=off"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm", "lamp=on"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":lower_wig_wag_arm", "normal"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":lower_wig_wag_arm", "lamp=off"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":lower_wig_wag_arm", "lamp=on"));
 		
 //		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":crossing_gate_lamps_sw_support", "normal"));
 //		for(EnumState flashState : EnumState.values())
