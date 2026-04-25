@@ -85,6 +85,7 @@ public class ClientProxy extends CommonProxy {
 				{
 					bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":crossing_gate_lamps_" + direction + "_lamp", "rotation=" + i + ",state=" + flashState.getName()));
 					bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":overhead_lamps_" + direction + "_lamp", "rotation=" + i + ",state=" + flashState.getName()));
+					bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":ped_crossing_lamps_" + direction + "_lamp", "rotation=" + i + ",state=" + flashState.getName()));
 				}
 			}
 		}
@@ -95,9 +96,17 @@ public class ClientProxy extends CommonProxy {
 		}
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":crossing_gate_pole_ext", "rotation=down"));
 		
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm_mount", "normal"));
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm", "normal"));
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm", "lamp=off"));
 		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":vertical_wig_wag_arm", "lamp=on"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm_mount", "normal"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm", "normal"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm", "lamp=off"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":wig_wag_arm", "lamp=on"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":lower_wig_wag_arm", "normal"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":lower_wig_wag_arm", "lamp=off"));
+		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":lower_wig_wag_arm", "lamp=on"));
 		
 //		bakeModel(e, new ModelResourceLocation(ModTrafficControl.MODID + ":crossing_gate_lamps_sw_support", "normal"));
 //		for(EnumState flashState : EnumState.values())
